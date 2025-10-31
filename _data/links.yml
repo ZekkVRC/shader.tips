@@ -202,3 +202,8 @@
   url: https://developer.nvidia.com/gpugems/gpugems3/part-i-geometry/chapter-4-next-generation-speedtree-rendering
   description: Discusses "several features of the GeForce 8800 that enable high-quality, next-generation extensions to SpeedTree. First, silhouette clipping adds detail to branch and trunk outlines. Next, shadow mapping adds realistic self-shadowing at the level of individual leaves. Additionally, we further refine the lighting with a two-sided-leaf lighting model and high-dynamic-range (HDR) rendering. Finally, multisample antialiasing along with alpha to coverage provide very high visual quality, free from aliasing artifacts."
   tags: [Math, Geom, Frag, Vert]
+
+- title: The Basics of Mastering Normal Maps [For VRC Users] (ノーマルマップを極めるための基本【VRCユーザー向け】)
+  url: https://note.com/dennoko_note/n/n418e682a8a04
+  description: Explains what normal maps are and their applications in detail.
+  tags: [Math, Frag, Fundementals, VRChat]
